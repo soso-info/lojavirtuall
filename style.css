@@ -1,0 +1,362 @@
+
+  /* CSS da pagina home que contem todas as estruturas necessarias para deixar o resultado dela */
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+display: grid;    
+grid-template-areas: 
+"header header header header"
+"aside aside  main main main "
+"footer footer footer";
+background-color: #B5B88C;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: #B5B88C;
+}
+
+#logo{
+position: absolute;
+height: 80px;
+width: 80px;
+left: 4vw;
+}
+
+main{
+display: grid;
+background-color: #B5B88C;
+}
+
+.barra_pesquisa input{
+    width: 100%;
+    padding: 8px 35px 8px 10px;
+    border-radius: 18px;
+    border: none;
+    height: 23px;
+    
+}
+
+.barra_pesquisa img{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+}
+
+.barra_pesquisa{
+    position: relative;
+    width: 45vw;
+    margin: 10px auto ;
+}
+
+ul a{
+  display: flex;
+text-decoration: none;
+color: white;
+justify-content: center;
+background-color: #B5B88C;
+border-radius: 4px;
+align-items: center;
+list-style: none;
+transition: color 0.3s;
+gap: 15px;
+padding: 4px;
+text-align: center;
+list-style: none;
+padding-left: 0;
+width: 200px;
+cursor: pointer green;
+}
+
+.container{
+
+position: absolute;
+background-color:#EACFAA;
+width: 150px;
+height: 50vh;
+gap: 15px;
+margin: 1px;
+line-height: 1.9;
+border-radius: 20px;
+bottom: 10px;
+top: 110px;
+left: 68px;
+}
+
+.container h3{
+  color: white;
+  justify-content: center;
+  text-align: center;
+  
+}
+
+
+.container li{
+list-style: none;
+text-align: center;
+}
+
+.container li a {
+  display: inline-block;
+  background-color: #B5B88C;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  width: 100px; 
+  text-align: center;
+  line-height: 1.5;
+  padding: 2px;
+}
+.container li a:hover{
+background-color: #C2C784; 
+  color: white; 
+  cursor: pointer; 
+}
+
+#user{
+position: absolute;
+height: 50px;
+width: 50px;
+right: 5vw;
+background-color: #B5B88C;
+}
+
+#carrinho{
+position: absolute;
+height: 50px;
+width: 50px;
+right: 15vw;
+}
+
+#raçao_home{
+width: 150px;
+height: 150px;
+display: flex;
+margin-left: 250px;
+margin-bottom: 200px;
+}
+
+.container_prin {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: auto auto auto auto;
+  padding: 20px;
+  justify-content: space-between;
+  flex-direction: row;
+  margin-right: 170px;
+  
+}
+
+.quadrado {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #EACFAA; 
+  padding: 10px;
+  gap: 30px;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#comida{
+  height: 20vh;
+  width: 20vw;
+}
+
+.preco {
+  display: flex;
+  flex-wrap: wrap;
+  font-weight: bold;
+  color: white;
+  background-color: #A5AF16;
+  margin-top: 185px;
+  margin-left: -210px;
+  width: 70px;
+  height: 30px;
+}
+
+.cama {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #EACFAA; 
+  padding: 20px;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  gap: 30px;
+  margin-top: 1px;
+  flex-direction: column
+}
+
+#dog{
+  width: 140px;
+  height: 140px;
+}
+
+.preco_dois {
+  display: flex;
+  font-weight: bold;
+  color: white;
+  background-color: #A5AF16;
+  margin-top: 185px;
+  margin-left: -210px;
+  width: 70px;
+  height: 30px;
+}
+
+.coleira {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #EACFAA; 
+  padding: 20px;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+
+}
+#coleira{
+  height: 150px;
+  width: 140px;
+}
+
+.preco_tres {
+  display: flex;
+  font-weight: bold;
+  color: white;
+  background-color: #A5AF16;
+  margin-top: 185px;
+  margin-left: -210px;
+  width: 70px;
+  height: 30px;
+}
+
+.pote {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #EACFAA; 
+  padding: 20px;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+
+}
+
+#comedouro{
+  width: 140px;
+  height: 140px;
+}
+.preco_quatro{
+  display: flex;
+  font-weight: bold;
+  color: white;
+  background-color: #A5AF16;
+  margin-top: 185px;
+  margin-left: -210px;
+  width: 70px;
+  height: 30px;
+}
+
+button{
+  background-color: #D6DF5F;
+  width: 130px;
+  border-radius: 10px;
+
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 0;
+    gap: 15px;
+    position: relative;
+  }
+
+  #logo {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    left: 0;
+  }
+
+  #user, #carrinho {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    right: 0;
+  }
+
+  .barra_pesquisa {
+    width: 40%;
+    margin: 10px auto;
+  }
+
+  .barra_pesquisa input {
+    width: 100%;
+  }
+
+  .barra_pesquisa img {
+    right: 15px;
+  }
+
+  .container {
+    position: relative;
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+    padding: 10px;
+    top: 0;
+    left: 0;
+  }
+
+  .container_prin {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 0 auto;
+    padding: 10px;
+  }
+
+  .quadrado, .cama, .coleira, .pote {
+    width: 90%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  #comida, #dog, #coleira, #comedouro {
+    width: 70%;
+    height: auto;
+  }
+
+  .preco, .preco_dois, .preco_tres, .preco_quatro{
+    margin: 10px 0;
+    width: fit-content;
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  ul a,
+  .container li a {
+    width: 100%;
+    max-width: 250px;
+    margin: 5px auto;
+  }
+}

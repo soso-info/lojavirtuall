@@ -1,0 +1,151 @@
+
+/* CSS da pagina de acompanhamento que contem todas as estruturas necessarias para deixar o 
+  resultado da tela de acompanhamento */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+display: grid;    
+grid-template-areas: 
+"header header header header"
+"aside aside  main main main "
+"footer footer footer";
+background-color: #B5B88C;
+}
+
+main{
+display: grid;
+background-color: #B5B88C;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: #B5B88C;
+}
+
+#logo{
+position: absolute;
+height: 80px;
+width: 80px;
+left: 4vw;
+}
+
+    .acompan {
+      width: fit-content;
+      margin: 50px auto;
+      background-color: #EACFAA;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+
+    .titulo1 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .etapas {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .etapa {
+      text-align: center;
+      width: 130px;
+      background-color: #B5B88C;
+      border-radius: 5px;
+    }
+
+    .etapa img {
+      width: 60px;
+      height: 60px;
+
+    }
+
+    .seta {
+      font-size: 50px;
+      color: #A5AF16;
+
+    }
+    .aga h3{
+        margin-left: 40vw;
+        text-align: center;
+      font-size: 18px;
+      background-color: #EACFAA;
+      width: 290px;
+      height: 60px;
+      border-radius: 5px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    @media (max-width: 768px) {
+  body{
+    width: 360px;
+  }
+    
+  header {
+    justify-content: center;
+    padding: 10px 0;
+  }
+
+  #logo {
+    position: static;
+    width: 60px;
+    height: 60px;
+  }
+
+  .acompan {
+    width: 90%;
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .titulo1 {
+    font-size: 16px;
+  }
+
+  .etapas {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .etapa {
+    width: 100%;
+    max-width: 250px;
+    padding: 10px;
+  }
+
+  .etapa img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .seta {
+    transform: rotate(90deg);
+    font-size: 30px;
+  }
+
+  .aga h3 {
+    margin: 20px auto;
+    font-size: 16px;
+    width: 90%;
+    height: auto;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

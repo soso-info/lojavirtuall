@@ -1,0 +1,310 @@
+
+  /* CSS da pagina de carrinho que contem todas as estruturas necessarias para deixar o resultado 
+da pagina do carrinho do e-commerce */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+display: grid;    
+grid-template-areas: 
+"header header header header"
+"aside aside  main main main "
+"footer footer footer";
+background-color: #B5B88C;
+}
+
+main{
+display: grid;
+background-color: #B5B88C;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: #B5B88C;
+}
+
+#logo{
+position: absolute;
+height: 80px;
+width: 80px;
+left: 4vw;
+}
+
+ul a{
+  display: flex;
+text-decoration: none;
+color: white;
+justify-content: center;
+background-color: #B5B88C;
+border-radius: 4px;
+align-items: center;
+list-style: none;
+transition: color 0.3s;
+gap: 15px;
+padding: 4px;
+text-align: center;
+list-style: none;
+padding-left: 0;
+width: 200px;
+cursor: pointer green;
+}
+
+.barra_pesquisa input{
+    width: 100%;
+    padding: 8px 35px 8px 10px;
+    border-radius: 18px;
+    border: none;
+    height: 23px;
+    
+}
+
+.barra_pesquisa img{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+}
+
+.barra_pesquisa{
+    position: relative;
+    width: 45vw;
+    margin: 10px auto ;
+}
+
+#user{
+position: absolute;
+height: 50px;
+width: 50px;
+right: 5vw;
+background-color: #B5B88C;
+}
+
+#carrinho{
+position: absolute;
+height: 50px;
+width: 50px;
+right: 15vw;
+}
+
+#raçao_home{
+width: 150px;
+height: 150px;
+display: flex;
+margin-left: 250px;
+margin-bottom: 200px;
+}
+
+
+button{
+  background-color: #D6DF5F;
+  width: 130px;
+  border-radius: 10px;
+}
+.botao-continuar {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #d2d854;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.titulo-carrinho {
+  width: 50%; 
+  margin: 20px auto;
+  background-color: #d2d854;
+  padding: 10px 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.conteudo {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 20px;
+}
+
+.produtos9 {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 300px;
+}
+
+.produto4 {
+  display: flex;
+  background-color: #f6d8b6;
+  padding: 15px;
+  border-radius: 12px;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.produto4 img {
+  width: 80px;
+}
+
+.resumo {
+  flex: 1;
+  background-color: #f6d8b6;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+ 
+}
+.info {
+  flex: 1;
+}
+
+.info h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.quantidade-preço {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.quantidade {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contador {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contador button {
+  padding: 3px 10px;
+  font-size: 18px;
+  border: none;
+  background-color: #d2d854;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.preço {
+  font-weight: bold;
+}
+
+#lixeira {
+  width: 30px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  body{
+    width: 180px;
+  }
+
+  header {
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 0;
+    gap: 15px;
+    position: relative;
+  }
+
+  #logo {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    left: 0;
+  }
+
+  #user, #carrinho {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    right: 0;
+  }
+
+  .barra_pesquisa {
+    width: 28%;
+    margin: 5px;
+  }
+
+  .barra_pesquisa input {
+    width: 100%;
+  }
+
+  .barra_pesquisa img {
+    right: 15px;
+  }
+
+  .titulo-carrinho {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .conteudo {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+  }
+
+  .produtos9 {
+    width: 90%;
+  }
+
+  .produto4 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .produto4 img {
+    width: 60px;
+  }
+
+  .quantidade-preço {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .contador button {
+    padding: 4px 8px;
+    font-size: 16px;
+  }
+
+  .resumo {
+    width: 90%;
+  }
+
+  .linha {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+  }
+
+  .botao-continuar {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+  }
+}
+

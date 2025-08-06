@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="finalizar.css">
+</head>
+<body>
+<!-- Aqui é a página de checkout, onde pede informações da pessoa que irá comprar 
+e informações se ela quer no pix ou cartão -->
+
+<header>
+<img src="img/logo.png" alt="" id="logo">
+    </header>
+
+    <div class="banner-ninho">
+  <span>NA NINHO PET, VOCÊ ENCONTRA OS MELHORES PRODUTOS DA REGIÃO!</span>
+  <img src="img/logo.png" alt="Logo Ninho Pet" id="logo_banner">
+</div>
+
+    <div class="tela">
+        <div class="form">
+<form action="acompanhamento.html" id="formu">
+    <h3>Digite seus dados abaixo:</h3>
+<label for="cep"> </label><br>
+    <input type="text" id="cep"   placeholder="CEP"required><br>
+
+    <label for="Estado" id="estado">     </label>
+       <select required id="estado">
+        <option value="" disabled selected>Selecione seu estado</option>
+        <option value="AC">Acre</option>
+        <option value="AL">Alagoas</option>
+        <option value="AP">Amapá</option>
+        <option value="AM">Amazonas</option>
+        <option value="BA">Bahia</option>
+        <option value="CE">Ceará</option>
+        <option value="DF">Distrito Federal</option>
+        <option value="ES">Espírito Santo</option>
+        <option value="GO">Goiás</option>
+        <option value="MA">Maranhão</option>
+        <option value="MT">Mato Grosso</option>
+        <option value="MS">Mato Grosso do Sul</option>
+        <option value="MG">Minas Gerais</option>
+        <option value="PA">Pará</option>
+        <option value="PB">Paraíba</option>
+        <option value="PR">Paraná</option>
+        <option value="PE">Pernambuco</option>
+        <option value="PI">Piauí</option>
+        <option value="RJ">Rio de Janeiro</option>
+        <option value="RN">Rio Grande do Norte</option>
+        <option value="RS">Rio Grande do Sul</option>
+        <option value="RO">Rondônia</option>
+        <option value="RR">Roraima</option>
+        <option value="SC">Santa Catarina</option>
+        <option value="SP">São Paulo</option>
+        <option value="SE">Sergipe</option>
+        <option value="TO">Tocantins</option>
+    </select>
+       
+<label for="cidade"> </label><br>
+    <input type="text" id="cidade" placeholder="Cidade" required>
+   
+    <label for="bairro"> </label><br>
+    <input type="text" id="bairro" placeholder="Bairro" required>
+
+    <label for="rua" > </label><br>
+    <input type="text" id="rua"  placeholder="Rua"required>
+
+<label for="numero" > </label><br>
+    <input type="number"placeholder="Número" id="numero"  required>
+    
+<label for="Complemento" > </label>
+    <input type="text" placeholder="Complemento(opcional)" id="complemento"><br>
+
+ 
+  </form>
+</div>
+
+
+    <div class="pagamento">
+      <h2>Escolha como quer pagar</h2>
+      <button class="btn-pagamento">Pix →</button>
+      <button class="btn-pagamento">Cartão de crédito/débito ↓ </button>
+  
+      <form action="acompanhamento.html" id="final">
+     
+
+      <input type="text" id="name" placeholder="Nome completo" required>
+
+ 
+    <input type="text" id="number" placeholder="Número do Cartão" required>
+    
+    <input type="text" id="name" placeholder="CVV" required>
+ 
+
+      <a href="acompanhamento.html"><button type="submit" class="btn-rastreamento">Ir para o rastreio da sua compra</button></a>    
+    </div>
+</form>
+</div>
+</body>
+</html>

@@ -1,0 +1,88 @@
+ /* CSS da pagina de login que contem todas as estruturas necessarias para deixar o desempenho correto da tela */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+display: grid;    
+grid-template-areas: 
+"header header header header"
+"aside aside  main main main "
+"footer footer footer";
+background-color: #B5B88C;
+}
+
+main{
+display: grid;
+background-color: #B5B88C;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: #B5B88C;
+}
+
+button{
+  background-color: #D6DF5F;
+  width: 130px;
+  border-radius: 10px;
+
+}
+
+#logo{
+position: absolute;
+height: 80px;
+width: 80px;
+left: 4vw;
+}
+
+#email{
+  border-radius: 10px;
+
+}
+#senha{
+  border-radius: 10px;
+}
+
+.cadastro a{
+  color: #6B701E;
+  list-style: none;
+  text-decoration: none;
+}
+.cadastro{
+  position: relative;
+  background-color: #EACFAA;
+  justify-content: center;
+  margin: 100px;
+  height: 430px;
+  width: 350px;
+  border-radius: 15px;
+  text-align: center; 
+}
+.cadastro h1{
+  text-align: center;
+}
+#google{
+  height: 40px;
+  width: 290px;
+  margin-left: 30px;
+}
+#xis{
+  height: 40px;
+  width: 260px;
+  margin-right: 10px;
+}
+#face{
+  height: 40px;
+  width: 260px;
+  margin-right: 15px;
+}
+
+.corpo2{
+  justify-content: center;
+  align-items: center;
+}

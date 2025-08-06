@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ração Seven Dogs</title>
+    <link rel="stylesheet" href="produto.css">
+</head>
+<body>
+   
+<!-- Esta página mostra informações do produto em si, no qual é clicado na página anterior -->
+   <header>
+     <img src="img/logo.png" alt="" id="logo">
+    <a href="user.html"> <img src="img/Group 46.png" alt="" id="user"  > </a>
+    <a href="carrinho.html"> <img src="img/Shopping cart.png" alt="" id="carrinho"> </a>
+
+<div class="barra_pesquisa">
+    <img src="img/lupa 1.png" id="lupa"  alt=" ">
+    <input type="text" placeholder="Pesquisar...">
+     
+</div>
+
+</header>
+<div class="prin_container">
+
+   <div class="miniaturas">
+      <img src="img/ração roxa.png" onclick="trocarImagem(this)" id="roxa">
+      <img src="img/ração azul.png" onclick="trocarImagem(this)" id="azul">
+      <img src="img/ração rosa.png" onclick="trocarImagem(this)" id="rosa">
+    </div>
+
+     <div class="imagem_principal">
+      <img id="img_grande" src="img/sevendogs.png" alt="">
+    </div>
+
+    <div class="anterior">De: R$ 199,90</div>
+    <div class="linha">_____________________________</div> 
+    <div class="atual">Por: R$ 169,90</div>
+<div class="novo">
+  <h4>Novo | Mais de 5 mil vendidos</h4>
+  </div>
+   <div class="texto"> 
+    <h2>Ração Seven Dogs para cães adultos de raças pequenas, sabor frango e batata doce. 14KG</h2>
+</div>
+    <div class="botoes">
+     <a href="finalizar.html"> <button type="submit"   class="comprar">Comprar agora</button></a>
+     <a href="carrinho.html"> <button type="submit"  class="carrinho">Adicionar item ao carrinho</button></a>
+    </div>
+ 
+
+ 
+    
+
+</div>
+
+<script>
+  function trocarImagem(elemento) {
+    document.getElementById("img_grande").src = elemento.src;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+
+/* CSS da pagina do checkout que contem todas as estruturas necessarias para deixar o resultado da pagina de finalizar */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+display: grid;    
+grid-template-areas: 
+"header header header header"
+"aside aside  main main main "
+"footer footer footer";
+background-color: #B5B88C;
+}
+
+main{
+display: grid;
+background-color: #B5B88C;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: #B5B88C;
+}
+
+#logo{
+position: absolute;
+height: 80px;
+width: 80px;
+left: 4vw;
+}
+
+button{
+  background-color: #D6DF5F;
+  width: 130px;
+  border-radius: 10px;
+
+}
+
+.tela{
+  display: flex;
+  justify-content: center center;
+  align-items: center;
+  text-align: center;
+  background-color: #EACFAA;
+  width: 450px;
+  height: 330px;
+  margin-left: 450px;
+  margin-top: 90px;
+  border-radius: 15px;
+}
+#formu {
+gap: 50px;
+line-height: 1.6;
+padding: 0px;
+margin-left: 30px
+
+}
+#formu h3{
+  font-size: 16px;
+}
+.pagamento {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  text-align: center; 
+  gap: 12px;
+}
+
+.pagamento h2 {
+  margin-right: 19px;
+  font-size: 15px;
+  color: #222;
+  font-style:unset;
+}
+
+.btn-pagamento {
+  background-color: #C2C784;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+ margin-left: 70px;
+  font-size: 13px;
+}
+
+.btn-pagamento:hover {
+  background-color: #898d51;
+}
+
+.btn-rastreamento {
+  background-color: #a9ad72;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 12px;
+}
+.btn-rastreamento:hover {
+  background-color: #898d51;
+}
+#cep{
+  border-radius: 10px;
+}
+#estado{
+  border-radius: 10px;
+}
+#cidade{
+  border-radius: 10px;
+}
+#bairro{
+  border-radius: 10px;
+}
+#rua{
+  border-radius: 10px;
+}
+#numero{
+  border-radius: 10px;
+}
+#complemento  {
+  border-radius: 10px;
+}
+#name{
+border-radius: 10px;
+}
+#number{
+border-radius: 10px;
+}
+#final{
+  margin-left: 30px;
+}
+.banner-ninho {
+  background-color: #E5D0A8; 
+  padding: 10px;
+  margin: 20px auto;
+  width: 40%;
+  height: 50%;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace; 
+  font-weight: bold;
+  font-size: 12px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  color: #5E3F1B; 
+  margin-top: 40px;
+}
+
+#logo_banner {
+  height: 60px;
+  width: 60px;
+  margin-left: 60px;
+}
+
+@media (max-width: 768px) {
+
+  body{
+    width: 300px;
+  }
+
+  header {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  #logo {
+    position: static;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .banner-ninho {
+    width: 90%;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 11px;
+    padding: 10px;
+  }
+
+  #logo_banner {
+    margin-left: 0;
+    height: 120px;
+  }
+
+  .tela {
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .form,
+  .pagamento {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  #formu,
+  #final {
+    margin-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  input,
+  select {
+    width: 90%;
+    padding: 8px;
+  }
+
+  .btn-pagamento,
+  .btn-rastreamento {
+    width: 90%;
+    margin-left: 0;
+  }
+
+  .btn-pagamento {
+    text-align: center;
+  }
+}

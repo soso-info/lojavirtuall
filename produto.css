@@ -1,0 +1,330 @@
+
+  /* CSS da pagina do produto, quando clicado na pagina de rações em geral, que contem todas 
+  as estruturas necessarias para deixar o resultado da tela*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+display: grid;    
+grid-template-areas: 
+"header header header header"
+"aside aside  main main main "
+"footer footer footer";
+background-color: #B5B88C;
+}
+
+main{
+display: grid;
+background-color: #B5B88C;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    background-color: #B5B88C;
+}
+
+#logo{
+position: absolute;
+height: 80px;
+width: 80px;
+left: 4vw;
+}
+
+ul a{
+  display: flex;
+text-decoration: none;
+color: white;
+justify-content: center;
+background-color: #B5B88C;
+border-radius: 4px;
+align-items: center;
+list-style: none;
+transition: color 0.3s;
+gap: 15px;
+padding: 4px;
+text-align: center;
+list-style: none;
+padding-left: 0;
+width: 200px;
+cursor: pointer green;
+}
+
+.barra_pesquisa input{
+    width: 100%;
+    padding: 8px 35px 8px 10px;
+    border-radius: 18px;
+    border: none;
+    height: 23px;
+    
+}
+
+.barra_pesquisa img{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+}
+
+.barra_pesquisa{
+    position: relative;
+    width: 45vw;
+    margin: 10px auto ;
+}
+
+
+#user{
+position: absolute;
+height: 50px;
+width: 50px;
+right: 5vw;
+background-color: #B5B88C;
+}
+
+#carrinho{
+position: absolute;
+height: 50px;
+width: 50px;
+right: 15vw;
+}
+
+#raçao_home{
+width: 150px;
+height: 150px;
+display: flex;
+margin-left: 250px;
+margin-bottom: 200px;
+}
+
+
+button{
+  background-color: #D6DF5F;
+  width: 130px;
+  border-radius: 10px;
+
+}
+
+.prin_container{
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.prin_container h4{
+  display: flex;
+  margin-bottom: 380px;
+  right: 80px;
+  
+}
+
+.texto{
+  display: flex;
+  background-color: #EACFAA;
+  border-radius: 15px;
+  padding: 10px;
+  margin-bottom: 250px;
+  margin-left: 20px;
+}
+
+.miniaturas {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.miniaturas img {
+  width: 70px;
+  height: 90px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s;
+  background-color: #EACFAA;
+}
+
+#roxa{
+height: 100px;
+width: 80px;
+}
+#azul{
+width: 80px;
+height: 90px;
+}
+#rosa{
+width: 80px;
+height: 80px;
+}
+.miniaturas img:hover {
+  transform: scale(1.1);
+}
+
+.anterior {
+  flex-wrap: wrap;
+  background-color: #EACFAA;
+  text-decoration: line-through #757f33;
+  font-size: 16px;
+  width: 190px;
+  margin-left: 20px;
+  right:30px ;
+  height: 40px;
+  border-radius: 5px;
+  text-align: center;
+}
+.atual {
+  font-weight: bold;
+  font-size: 20px;
+  background-color: #EACFAA;
+  display: flex;
+  border-radius: 5px;
+  width: 250px;
+  text-align: center;
+ margin-top: 120px;
+ margin-right: 0px;
+}
+
+.botoes {
+  display: flex;
+  flex-direction: column; 
+  gap: 8px; 
+  margin-top: 370px; 
+   width: 150px ;
+  padding: 15px;
+   border: none;
+   font-size: 16px;
+   cursor: pointer;
+   border-radius: 8px;
+margin-right: 100px;
+  font-weight: bold;
+}
+
+.comprar {
+  background-color: #e2e955;
+  border: none;
+  font-size: 15px;
+    cursor: pointer;
+    padding: 10px;
+}
+.carrinho {
+  background-color: #757f33;
+  color: white;
+  border: none;
+  font-size: 15px;
+    cursor: pointer;
+  padding: 10px;
+}
+.comprar:hover{
+  background-color: #EACFAA;
+}
+.carrinho:hover{
+  background-color: #EACFAA;
+}
+.imagem_principal{
+  background-color: #EACFAA;
+  border-radius: 20px;
+  margin-left: 15px;
+}
+.linha{
+  position: fixed;
+  margin-top: 40px;
+  margin-right: 350px;
+}
+.novo h4{
+margin-left: -50px;
+}
+
+@media (max-width: 768px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 0;
+    gap: 15px;
+    position: relative;
+  }
+
+  #logo {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    left: 0;
+  }
+
+  #user, #carrinho {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    right: 0;
+  }
+
+  .barra_pesquisa {
+    width: 40%;
+    margin: 5px;
+  }
+
+  .barra_pesquisa input {
+    width: 100%;
+  }
+
+  .barra_pesquisa img {
+    right: 15px;
+  }
+
+  .prin_container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .miniaturas {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .imagem_principal {
+    margin-left: 0;
+    max-width: 90vw;
+  }
+
+  .texto {
+    margin: 10px;
+    margin-bottom: 20px;
+  }
+
+  .anterior,
+  .atual {
+    margin: 10px auto;
+    text-align: center;
+  }
+
+  .linha {
+    display: none;
+  }
+
+  .prin_container h4 {
+    margin: 0;
+  }
+
+  .botoes {
+    margin: 20px auto;
+    align-items: center;
+    width: 100%;
+  }
+
+  .botoes button {
+    padding: 30px 0;
+    font-size: 1.3rem;
+  }
+}
